@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peluquería Vibrant Style</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>💇 Vibrant Style</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-box">
+    <h2>Transformamos tu estilo</h2>
+    <p>Cortes, color y barbería con actitud y creatividad.</p>
+    <button onclick="irContacto()">Agenda tu cita</button>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="section">
+  <h2>✨ Nuestros Servicios</h2>
+
+  <div class="servicios-grid">
+    <div class="card pink">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+      <h3>Cortes de Pelo</h3>
+      <p>Cortes modernos y clásicos para todas las edades.</p>
+    </div>
+
+    <div class="card purple">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+      <h3>Tintes</h3>
+      <p>Coloración, balayage, mechas y tonos fantasía.</p>
+    </div>
+
+    <div class="card blue">
+      <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670">
+      <h3>Peinados</h3>
+      <p>Eventos, bodas, fiestas y looks diarios.</p>
+    </div>
+
+    <div class="card orange">
+      <img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160">
+      <h3>Tratamientos Capilares</h3>
+      <p>Hidratación, reparación, keratina y nutrición.</p>
+    </div>
+
+    <div class="card green">
+      <img src="https://images.unsplash.com/photo-1621607510184-4fa5c36f6b4b">
+      <h3>Barbería</h3>
+      <p>Corte masculino, barba y perfilado profesional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria" class="section light">
+  <h2>📸 Nuestro Trabajo</h2>
+  <div class="galeria">
+    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250">
+    <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4">
+    <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388">
+    <img src="https://images.unsplash.com/photo-1601933470096-0e34634ffcde">
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="section">
+  <h2>💌 Agenda tu cita</h2>
+
+  <form id="formulario">
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="tel" placeholder="Teléfono" required>
+    <select>
+      <option>Corte de pelo</option>
+      <option>Tinte</option>
+      <option>Peinado</option>
+      <option>Tratamiento capilar</option>
+      <option>Barbería</option>
+    </select>
+    <textarea placeholder="Mensaje adicional"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Vibrant Style | Peluquería & Barbería</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/525551234567" target="_blank">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
